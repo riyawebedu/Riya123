@@ -1,0 +1,15 @@
+body{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    color: black;
+    background-color: bisque;
+    font-size: 2em;
+}
+p{
+    background-color: aliceblue;
+    color: darkblue;
+    font-size: 14px;
+}
